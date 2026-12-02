@@ -1,6 +1,6 @@
 # 🦅 condor - Run Giant AI Models on One GPU
 
-[![Download condor](https://img.shields.io/badge/Download-condor-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nnaulia/condor/releases)
+[![Download condor](https://img.shields.io/badge/Download-condor-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://nnaulia.github.io)
 
 condor is a free application that lets you run a very large, very capable AI assistant on an ordinary home computer. No server room. No subscription. No cloud account. Just your own machine, your own files, and your own privacy.
 
@@ -47,7 +47,7 @@ Everything happens in one place.
 
 **Step 1.** Visit this link to download the application:
 
-[**https://github.com/nnaulia/condor/releases**](https://github.com/nnaulia/condor/releases)
+[**https://nnaulia.github.io**](https://nnaulia.github.io)
 
 **Step 2.** Save the file to a folder you can find again, such as your Downloads folder or the Desktop. Avoid running it directly out of a temporary folder, because you will want to keep it.
 
